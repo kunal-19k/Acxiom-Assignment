@@ -1,0 +1,207 @@
+/* ====== GENERAL DASHBOARD LAYOUT ====== */
+.vendor-dashboard {
+  display: flex;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f8;
+}
+
+/* ====== SIDEBAR ====== */
+.sidebar {
+  width: 250px;
+  background: #1e2a38;
+  color: #fff;
+  padding: 25px 20px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 22px;
+  color: #00d1b2;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  margin-bottom: 12px;
+  text-align: center;
+  background: #2e3c4e;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar ul li:hover {
+  background: #00d1b2;
+  color: #fff;
+}
+
+.sidebar ul li.active {
+  background: #00d1b2;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* ====== MAIN CONTENT ====== */
+.content {
+  flex: 1;
+  padding: 40px;
+  background: #ffffff;
+}
+
+.section {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.section h3 {
+  margin-bottom: 20px;
+  color: #1e2a38;
+  border-bottom: 2px solid #00d1b2;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* ====== SUB BUTTONS ====== */
+.sub-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.sub-buttons button,
+.sub-btn {
+  background: #00d1b2;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.sub-buttons button:hover,
+.sub-btn:hover {
+  background: #00b49a;
+  transform: scale(1.05);
+}
+
+/* ====== TABLE SECTION ====== */
+.table-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.table-section th,
+.table-section td {
+  border: 1px solid #dcdcdc;
+  padding: 12px;
+  text-align: center;
+}
+
+.table-section th {
+  background: #00d1b2;
+  color: white;
+  font-weight: 600;
+}
+
+.table-section tr:nth-child(even) {
+  background-color: #f7f9fb;
+}
+
+/* ====== DELETE BUTTON ====== */
+.delete-btn {
+  background: #ff4c4c;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #e33d3d;
+  transform: scale(1.05);
+}
+
+/* ====== FORM SECTION ====== */
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 300px;
+  margin-top: 15px;
+}
+
+.form-section input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.form-section input:focus {
+  outline: none;
+  border-color: #00d1b2;
+  box-shadow: 0 0 5px rgba(0, 209, 178, 0.5);
+}
+
+.form-section button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.form-section button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 768px) {
+  .vendor-dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .sub-buttons {
+    justify-content: center;
+  }
+
+  .form-section {
+    width: 100%;
+  }
+}
+
